@@ -1,0 +1,95 @@
+# houston_concrete_city_state = {
+#     icon = GFX_idea_generic_religion
+#     enable = { always = yes }
+# 	local_supplies = 1.5
+# 	monthly_population = 0.10
+# 	consumer_goods_expected_value = 0.10
+# 	stability_factor = -0.10
+# 	local_building_slots_factor = 0.2
+# }
+# houston_concrete_city_lesser_state = {
+#     icon = GFX_idea_generic_religion
+#     enable = { always = yes }
+# 	local_supplies = 1.2
+# 	monthly_population = 0.5
+# 	consumer_goods_expected_value = 0.5
+# 	stability_factor = -0.5
+# 	local_building_slots_factor = 0.2
+# }
+# the_alamo_state = {
+#     icon = GFX_goal_focus_alamo_enc
+#     enable = { always = yes }
+# 	local_supplies = 1.5
+# 	war_support_factor = 0.15
+# 	local_building_slots_factor = 0.2
+# 	recruitable_population_factor = 0.05
+# 	targeted_modifier = {
+# 		tag = ARM
+# 		defense_bonus_against = 0.2
+# 	}
+# }
+# the_cannery_state = {
+#     icon = GFX_idea_generic_naval_industry
+#     enable = { always = yes }
+# 	local_supplies = 1.2
+# 	stability_factor = 0.15
+# 	local_building_slots_factor = -0.1
+# 	consumer_goods_expected_value = -0.15
+# }
+# paradise_state = {
+#     icon = GFX_idea_EDN_paradise
+#     enable = { always = yes }
+# 	local_supplies = 1.2
+# 	stability_factor = 0.05
+# 	local_building_slots_factor = 0.15
+# 	monthly_population = 0.10
+# }
+# carthage_gas_fields_state = {
+#     icon = GFX_idea_TIM_patch_energy
+#     enable = { always = yes }
+# 	fuel_gain_factor = tep_fuel
+# 	max_fuel_factor = tep_fuel
+# 	production_oil_factor = tep_oil
+# 	local_resources_factor = tep_resources
+# }
+# city_of_unity_state = {
+#     icon = GFX_idea_BDT_unity
+#     enable = { always = yes }
+# 	local_supplies = 1.2
+# 	monthly_population = 0.25
+# 	stability_factor = 0.10
+# }
+# economic_hub_texas_state = {
+#     icon = GFX_idea_lns_lubbock_expedition
+#     enable = { always = yes }
+# 	local_supplies = 1.5
+# 	consumer_goods_expected_value = -0.05
+# 	local_resources_factor = 0.1
+# }
+# industrial_center_texas_dallas_state = {
+#     icon = GFX_idea_pre-war_industry
+#     enable = { always = yes }
+# 	local_supplies = 1.5
+# 	local_building_slots_factor = 0.1
+# 	consumer_goods_expected_value = -0.05
+# 	local_resources_factor = 0.05
+# 	production_speed_buildings_factor = 0.05
+# }
+# industrial_center_texas_fort_worth_state = {
+#     icon = GFX_idea_pre-war_industry
+#     enable = { always = yes }
+# 	local_supplies = 1.5
+# 	local_building_slots_factor = 0.1
+# 	consumer_goods_expected_value = -0.05
+# 	local_resources_factor = 0.05
+# 	production_speed_buildings_factor = 0.05
+# }
+# communications_hub_texas_state = {
+#     icon = GFX_idea_generic_radio_pack
+#     enable = { always = yes }
+# 	local_building_slots_factor = -0.1
+# 	consumer_goods_expected_value = 0.1
+# 	production_speed_buildings_factor = 0.05
+# 	initiative_factor = 0.2
+# 	diplomacy_distance = 200
+# }
